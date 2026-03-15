@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+requests
+gspread
+google-auth
+google-cloud-aiplatform
+google-genai
+google-generativeai
+python-dotenv
+google-api-python-client
